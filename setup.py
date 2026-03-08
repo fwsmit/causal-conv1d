@@ -175,6 +175,10 @@ if not SKIP_CUDA_BUILD:
 
         if bare_metal_version <= Version("12.9"):
             cc_flag.append("-gencode")
+            cc_flag.append("arch=compute_60,code=sm_60")
+            cc_flag.append("-gencode")
+            cc_flag.append("arch=compute_61,code=sm_61")
+            cc_flag.append("-gencode")
             cc_flag.append("arch=compute_62,code=sm_62")
             cc_flag.append("-gencode")
             cc_flag.append("arch=compute_70,code=sm_70")
